@@ -67,9 +67,9 @@ I build the quiet machinery of everyday life: **MCP bridges** that let AI assist
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=YumamaX3&hide_border=true&background=270%2C0B1E33%2C12294A%2C1B3A66&ring=2E7CF6&fire=FFE9A8&currStreakLabel=8FD3FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=B8D8F0&dates=8FA3BF&stroke=1B3A66&locale=id&short_numbers=true&timezone=Asia%2FJakarta&border_radius=14" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=YumamaX3&hide_border=true&background=270%2CFFFFFF%2CF0F5FB&ring=2E7CF6&fire=1B3A66&currStreakLabel=2E7CF6&currStreakNum=24292F&sideNums=24292F&sideLabels=57606A&dates=57606A&stroke=DDE7F3&locale=id&short_numbers=true&timezone=Asia%2FJakarta&border_radius=14" />
-    <img src="https://streak-stats.demolab.com?user=YumamaX3&hide_border=true&background=270%2C0B1E33%2C12294A%2C1B3A66&ring=2E7CF6&fire=FFE9A8&currStreakLabel=8FD3FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=B8D8F0&dates=8FA3BF&stroke=1B3A66&locale=id&short_numbers=true&timezone=Asia%2FJakarta&border_radius=14" alt="Streak stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/streak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/streak-light.svg" />
+    <img src="profile/streak-dark.svg" alt="Streak stats" />
   </picture>
 </p>
 
