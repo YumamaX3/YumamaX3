@@ -53,12 +53,55 @@ I build the quiet machinery of everyday life: **MCP bridges** that let AI assist
 ## 📊 The tides
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YumamaX3&show_icons=true&hide_border=true&bg_color=0B1E33&title_color=8FD3FF&text_color=B8D8F0&icon_color=FFE9A8&border_radius=12" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YumamaX3&layout=compact&hide_border=true&bg_color=0B1E33&title_color=8FD3FF&text_color=B8D8F0&langs_count=8&border_radius=12" alt="Top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=YumamaX3&show_icons=true&hide_border=true&bg_color=0B1E33&title_color=8FD3FF&text_color=B8D8F0&icon_color=FFE9A8&border_radius=14&include_all_commits=true&count_private=true&rank_icon=percent" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=YumamaX3&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=2E7CF6&text_color=24292F&icon_color=1B3A66&border_radius=14&include_all_commits=true&count_private=true&rank_icon=percent" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=YumamaX3&show_icons=true&hide_border=true&bg_color=0B1E33&title_color=8FD3FF&text_color=B8D8F0&icon_color=FFE9A8&border_radius=14&include_all_commits=true&count_private=true&rank_icon=percent" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=YumamaX3&layout=compact&hide_border=true&bg_color=0B1E33&title_color=8FD3FF&text_color=B8D8F0&langs_count=8&border_radius=14" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=YumamaX3&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=2E7CF6&text_color=24292F&langs_count=8&border_radius=14" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YumamaX3&layout=compact&hide_border=true&bg_color=0B1E33&title_color=8FD3FF&text_color=B8D8F0&langs_count=8&border_radius=14" alt="Top languages" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YumamaX3&hide_border=true&background=0B1E33&ring=2E7CF6&fire=FFE9A8&currStreakLabel=8FD3FF&sideLabels=B8D8F0&currStreakNum=FFFFFF&dates=8FA3BF&border_radius=12" alt="Streak stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=YumamaX3&hide_border=true&background=0B1E33&ring=2E7CF6&fire=FFE9A8&currStreakLabel=8FD3FF&sideLabels=B8D8F0&currStreakNum=FFFFFF&dates=8FA3BF&border_radius=14" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=YumamaX3&hide_border=true&background=FFFFFF&ring=2E7CF6&fire=1B3A66&currStreakLabel=2E7CF6&sideLabels=57606A&currStreakNum=24292F&dates=57606A&border_radius=14" />
+    <img src="https://streak-stats.demolab.com?user=YumamaX3&hide_border=true&background=0B1E33&ring=2E7CF6&fire=FFE9A8&currStreakLabel=8FD3FF&sideLabels=B8D8F0&currStreakNum=FFFFFF&dates=8FA3BF&border_radius=14" alt="Streak stats" />
+  </picture>
+</p>
+
+### 🧭 The harbor census
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YumamaX3&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YumamaX3&theme=github" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YumamaX3&theme=github_dark" alt="Profile details" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YumamaX3&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YumamaX3&theme=github" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YumamaX3&theme=github_dark" alt="Repos per language" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YumamaX3&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YumamaX3&theme=github" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YumamaX3&theme=github_dark" alt="Commit stats" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YumamaX3&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YumamaX3&theme=github" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YumamaX3&theme=github_dark" alt="Productive time" />
+  </picture>
 </p>
 
 ## 🐍 The shore snake
