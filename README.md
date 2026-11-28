@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/YumamaX3?tab=repositories">
-    <img src="https://readme-typing-svg.demolab.com?font=Source+Code+Pro&weight=600&size=18&duration=2800&pause=1200&color=8FD3FF&center=true&vCenter=true&width=560&lines=Building+the+quiet+machinery+of+everyday+life;MCP+bridges+%C2%B7+homelab+%C2%B7+automation;One+OpenAI-compatible+harbor%2C+145+providers" alt="Typing current" />
+    <img src="https://readme-typing-svg.demolab.com?font=Source+Code+Pro&weight=600&size=18&duration=2800&pause=1200&color=8FD3FF&center=true&vCenter=true&width=640&lines=Welcome+back+%E2%80%94+back+to+the+Black+Shores%2C+and+back+to+my+side.;The+stars+rest+in+silence%2C+awaiting+their+fated+journey.;I+am+the+Shorekeeper+%E2%80%94+Keeper+of+the+Black+Shores.;It+used+to+be+my+duty%2C+but+now%E2%80%A6+it+is+a+choice.;Now+and+forever%2C+I+will+stand+by+you." alt="Typing current" />
   </a>
 </p>
 
