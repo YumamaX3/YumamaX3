@@ -1,0 +1,10 @@
+<svg width="1200" height="60" viewBox="0 0 1200 60" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="wave divider">
+  <g opacity="0.35">
+    <path fill="#2E7CF6" d="M-100,28 C120,18 380,42 620,32 C840,24 1080,44 1300,30 L1300,60 L-100,60 Z"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 30 0; 0 0" dur="8s" repeatCount="indefinite"/>
+  </g>
+  <g opacity="0.5">
+    <path fill="#8FD3FF" d="M-100,44 C150,34 430,54 700,44 C920,36 1120,54 1300,44 L1300,60 L-100,60 Z"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0; -36 0; 0 0" dur="6.5s" begin="0.6s" repeatCount="indefinite"/>
+  </g>
+</svg>

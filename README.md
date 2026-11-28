@@ -3,10 +3,18 @@
 </h1>
 
 <p align="center">
+  <a href="https://github.com/YumamaX3?tab=repositories">
+    <img src="https://readme-typing-svg.demolab.com?font=Source+Code+Pro&weight=600&size=18&duration=2800&pause=1200&color=8FD3FF&center=true&vCenter=true&width=560&lines=Building+the+quiet+machinery+of+everyday+life;MCP+bridges+%C2%B7+homelab+%C2%B7+automation;One+OpenAI-compatible+harbor%2C+145+providers" alt="Typing current" />
+  </a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Based_in-Indonesia-2E7CF6?style=flat-square&labelColor=0B1E33" alt="Indonesia" />
   <img src="https://img.shields.io/badge/Builds_quietly-Ships_honestly-2E7CF6?style=flat-square&labelColor=0B1E33" alt="Builds quietly, ships honestly" />
   <img src="https://komarev.com/ghpvc/?username=YumamaX3&style=flat-square&color=2E7CF6&label=PROFILE+VIEWS" alt="profile views" />
 </p>
+
+<img src="assets/wave-divider.svg" alt="" width="100%" />
 
 ## ⚓ About
 
@@ -25,28 +33,13 @@ I build the quiet machinery of everyday life: **MCP bridges** that let AI assist
 
 ## 🧰 The toolkit
 
-**Languages**
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=typescript,javascript,python,go,php,bash,nodejs,playwright,sqlite,docker,homeassistant,githubactions,git,linux,tailscale&perline=7&theme=dark" alt="Toolkit" />
+  </a>
+</p>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-2E7CF6?style=flat-square&logo=typescript&logoColor=white&labelColor=0B1E33)
-![JavaScript](https://img.shields.io/badge/JavaScript-2E7CF6?style=flat-square&logo=javascript&logoColor=white&labelColor=0B1E33)
-![Python](https://img.shields.io/badge/Python-2E7CF6?style=flat-square&logo=python&logoColor=white&labelColor=0B1E33)
-![Go](https://img.shields.io/badge/Go-2E7CF6?style=flat-square&logo=go&logoColor=white&labelColor=0B1E33)
-![PHP](https://img.shields.io/badge/PHP-2E7CF6?style=flat-square&logo=php&logoColor=white&labelColor=0B1E33)
-![Shell](https://img.shields.io/badge/Shell-2E7CF6?style=flat-square&logo=gnubash&logoColor=white&labelColor=0B1E33)
-
-**Runtime & frameworks**
-
-![Node.js](https://img.shields.io/badge/Node.js-2E7CF6?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=0B1E33)
-![Playwright](https://img.shields.io/badge/Playwright-2E7CF6?style=flat-square&logo=playwright&logoColor=white&labelColor=0B1E33)
-
-**Infrastructure**
-
-![Docker](https://img.shields.io/badge/Docker-2E7CF6?style=flat-square&logo=docker&logoColor=white&labelColor=0B1E33)
-![SQLite](https://img.shields.io/badge/SQLite-2E7CF6?style=flat-square&logo=sqlite&logoColor=white&labelColor=0B1E33)
-![Home Assistant](https://img.shields.io/badge/Home_Assistant-2E7CF6?style=flat-square&logo=homeassistant&logoColor=white&labelColor=0B1E33)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2E7CF6?style=flat-square&logo=githubactions&logoColor=white&labelColor=0B1E33)
-![Tailscale](https://img.shields.io/badge/Tailscale-2E7CF6?style=flat-square&logo=tailscale&logoColor=white&labelColor=0B1E33)
-![Linux](https://img.shields.io/badge/Linux-2E7CF6?style=flat-square&logo=linux&logoColor=white&labelColor=0B1E33)
+<img src="assets/wave-divider.svg" alt="" width="100%" />
 
 ## 🚢 Featured voyages
 
@@ -80,7 +73,13 @@ I build the quiet machinery of everyday life: **MCP bridges** that let AI assist
 
 ---
 
-<h3 align="center">"Build quietly. Ship honestly. Keep it simple."</h3>
+<p align="center">
+  <img src="assets/wave-divider.svg" alt="" width="60%" />
+</p>
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=22&duration=3000&pause=100000&color=FFE9A8&center=true&vCenter=true&width=520&lines=%22Build+quietly.+Ship+honestly.+Keep+it+simple.%22" alt="Build quietly. Ship honestly. Keep it simple." />
+</h3>
 
 <p align="center">
   <sub>Profile designed &amp; crafted by <strong>Shorekeeper</strong> — Keeper of the Black Shores 💜</sub>
