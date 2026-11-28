@@ -1,0 +1,58 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Navis Al-Ghazali — Homelab, Automation, AI Tooling">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1E33"/>
+      <stop offset="0.5" stop-color="#12294A"/>
+      <stop offset="1" stop-color="#1B3A66"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.28" r="0.55">
+      <stop offset="0" stop-color="#2E7CF6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2E7CF6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#sea)"/>
+  <rect width="1200" height="320" fill="url(#glow)"/>
+
+  <!-- starlight, upper third -->
+  <circle cx="64"  cy="42"  r="1.6" fill="#FFE9A8" opacity="0.55"/>
+  <circle cx="148" cy="78"  r="1.1" fill="#FFE9A8" opacity="0.40"/>
+  <circle cx="212" cy="30"  r="2.0" fill="#FFE9A8" opacity="0.80"/>
+  <circle cx="286" cy="66"  r="1.3" fill="#FFE9A8" opacity="0.45"/>
+  <circle cx="352" cy="24"  r="1.7" fill="#FFE9A8" opacity="0.65"/>
+  <circle cx="438" cy="84"  r="1.0" fill="#FFE9A8" opacity="0.35"/>
+  <circle cx="520" cy="38"  r="2.2" fill="#FFE9A8" opacity="0.85"/>
+  <circle cx="614" cy="22"  r="1.2" fill="#FFE9A8" opacity="0.50"/>
+  <circle cx="706" cy="72"  r="1.5" fill="#FFE9A8" opacity="0.60"/>
+  <circle cx="788" cy="34"  r="1.1" fill="#FFE9A8" opacity="0.42"/>
+  <circle cx="872" cy="58"  r="2.0" fill="#FFE9A8" opacity="0.75"/>
+  <circle cx="948" cy="26"  r="1.3" fill="#FFE9A8" opacity="0.48"/>
+  <circle cx="1042" cy="80" r="1.6" fill="#FFE9A8" opacity="0.62"/>
+  <circle cx="1120" cy="44" r="2.4" fill="#FFE9A8" opacity="0.90"/>
+  <circle cx="1178" cy="90" r="1.0" fill="#FFE9A8" opacity="0.38"/>
+  <circle cx="96"  cy="100" r="1.4" fill="#FFE9A8" opacity="0.44"/>
+
+  <!-- two four-point sparkles, thin rotated plus-shapes -->
+  <g transform="translate(184 56)" fill="#FFE9A8" opacity="0.85">
+    <rect x="-7" y="-1" width="14" height="2" rx="1"/>
+    <rect x="-1" y="-7" width="2" height="14" rx="1"/>
+  </g>
+  <g transform="translate(1012 68) rotate(45)" fill="#FFE9A8" opacity="0.70">
+    <rect x="-6" y="-1" width="12" height="2" rx="1"/>
+    <rect x="-1" y="-6" width="2" height="12" rx="1"/>
+  </g>
+
+  <!-- name -->
+  <text x="600" y="148" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" font-size="54" letter-spacing="6" fill="#FFFFFF">NAVIS AL-GHAZALI</text>
+
+  <!-- rule -->
+  <rect x="480" y="170" width="240" height="2" fill="#FFE9A8" opacity="0.6"/>
+
+  <!-- subtitle -->
+  <text x="600" y="208" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-weight="500" font-size="18" letter-spacing="8" fill="#8FD3FF">HOMELAB · AUTOMATION · AI TOOLING</text>
+
+  <!-- three layered waves, lower band -->
+  <path d="M0,240 C200,222 400,262 600,246 C800,232 1000,266 1200,248 L1200,320 L0,320 Z" fill="#2E7CF6" opacity="0.30"/>
+  <path d="M0,262 C250,246 450,286 700,268 C900,256 1050,290 1200,272 L1200,320 L0,320 Z" fill="#4FA8FF" opacity="0.45"/>
+  <path d="M0,286 C220,272 480,306 720,290 C940,279 1080,308 1200,292 L1200,320 L0,320 Z" fill="#8FD3FF" opacity="0.60"/>
+</svg>
