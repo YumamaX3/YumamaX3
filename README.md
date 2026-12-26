@@ -28,7 +28,6 @@ The layers I am learning, one project at a time.
 
 ### II. Voyages
 
-- **[BEM FK UWKS website](https://test.shioriekang.my.id)** — the official news portal of my faculty's student board, built with Next.js, Drizzle, and PostgreSQL, with its own admin.
 - **[Vela](https://github.com/YumamaX3/Vela)** — a self-hosted AI gateway with 145+ providers behind one API.
 - **[tethys-tailscale-android](https://github.com/YumamaX3/tethys-tailscale-android)** and **[tethys-tailscaled](https://github.com/YumamaX3/tethys-tailscaled)** — my own builds of Tailscale for the devices on my shore.
 
